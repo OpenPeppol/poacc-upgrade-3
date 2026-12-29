@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t21-base-3.0">
+	<assert>
+		<scope>PEPPOL-T21-R001</scope>
+		<description>Verify that the validity period end date is not before the start date</description>
+	</assert>
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T21-R001</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ValidityPeriod>
+				<cbc:StartDate>2022-02-01</cbc:StartDate>
+				<cbc:EndDate>2023-01-31</cbc:EndDate>
+			</cac:ValidityPeriod>
+
+		</CataloguePricingUpdate>
+	</test>
+	<test id="2">
+		<assert>
+			<success>PEPPOL-T21-R001</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ValidityPeriod>
+				<cbc:StartDate>2022-02-01</cbc:StartDate>
+				<cbc:EndDate>2022-02-01</cbc:EndDate>
+			</cac:ValidityPeriod>
+
+		</CataloguePricingUpdate>
+	</test>
+	<test id="3">
+		<assert>
+			<success>PEPPOL-T21-R001</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ValidityPeriod>
+				<cbc:StartDate>2022-02-01</cbc:StartDate>
+			</cac:ValidityPeriod>
+
+		</CataloguePricingUpdate>
+	</test>
+	<test id="4">
+		<assert>
+			<success>PEPPOL-T21-R001</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ValidityPeriod>
+				<cbc:EndDate>2023-01-31</cbc:EndDate>
+			</cac:ValidityPeriod>
+
+		</CataloguePricingUpdate>
+	</test>
+	<test id="5">
+		<assert>
+			<error>PEPPOL-T21-R001</error>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ValidityPeriod>
+				<cbc:StartDate>2022-02-01</cbc:StartDate>
+				<cbc:EndDate>2022-01-31</cbc:EndDate>
+			</cac:ValidityPeriod>
+
+		</CataloguePricingUpdate>
+	</test>
+</testSet>

@@ -1,0 +1,39 @@
+[[use-case-2-catalogue-price-update-and-negative-response]]
+= Use case 2 – Catalogue price update and negative response
+
+
+
+[cols="2,4",options="header",]
+|====
+|*Use Case No* |2
+|*Use Case Name* |Catalogue price updates from the provider and reject from the receiver.
+|*Use Case Description* a|
+The provider sends a catalogue price update to the receiver.
+
+The catalogue price update contains changes in the previous catalogue.
+
+After receiving the catalogue price update, the buyer rejects the catalogue price update using a response message.
+
+|*Parties involved* a|
+Catalogue Provider (same legal entity as the Supplier/Seller in this use case)
+
+Catalogue Receiver (same legal entity as the Customer/Buyer in this use case)
+
+|*Assumptions* a|
+1.  The Seller has previously sent a catalogue to the Buyer.
+2.  The Seller wants to update the catalogue prices
+
+|*The flow* a|
+1.  The Seller identifies the items, where the catalogue price update is needed
+2.  The Provider creates a catalogue price update message
+3.  The Provider sends the message to the Receiver
+4.  The Buyer verifies the content in the message and considers to accept or reject the catalogue price update.
+5.  The Buyer sends a catalogue update response with reject.
+6.  The Seller handles the negative response.
+
+|*Result* a|
+1.  The Buyer did not insert the changes in the ERP-system
+2.  The Seller needs to correct the information in his ERP-system.
+
+|*XML example file* |See Appendix A for the sample files CataloguePriceUpdate_Example-2.xml and CatalogueUpdateResponse_Example-2.xml illustrating Use Case 2.
+|====

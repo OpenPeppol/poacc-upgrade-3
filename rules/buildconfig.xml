@@ -6,6 +6,8 @@
 <!-- unit testing -->
   <testfolder>unit-catalogue</testfolder>
   <testfolder>unit-catalogue-response</testfolder>
+  <testfolder>unit-catalogue-price-update</testfolder>
+  <testfolder>unit-catalogue-update-response</testfolder>
   <testfolder>unit-common</testfolder>
   <testfolder>unit-despatch-advice</testfolder>
   <testfolder>unit-invoice-response</testfolder>
@@ -31,6 +33,7 @@
   <testfolder>snippets/order-response</testfolder>
   <testfolder>snippets/order-agreement</testfolder>
   <testfolder>snippets/catalogue</testfolder>
+  <testfolder>snippets/cataloguepriceupdate</testfolder>
   <testfolder>snippets/punchout</testfolder>
   <testfolder>snippets/despatch</testfolder>
   <testfolder>snippets/mlr</testfolder>
@@ -61,6 +64,18 @@
     <title>PEPPOL Catalogue Response 3.0 (T58)</title>
     <inherit>ubl-applicationresponse-2.1</inherit>
     <file source="sch/PEPPOLBIS-T58.sch" path="xsl/PEPPOLBIS-T58.xsl"/>
+  </configuration>
+  <configuration>
+    <identifier>peppolbis-t21-base-3.0</identifier>
+    <title>PEPPOL Catalogue Price Update 3.0 (T21)</title>
+    <inherit>ubl-cataloguepricingupdate-2.1</inherit>
+    <file source="sch/PEPPOLBIS-T21.sch" path="xsl/PEPPOLBIS-T21.xsl"/>
+  </configuration>
+  <configuration>
+    <identifier>peppolbis-t59-base-3.0</identifier>
+    <title>PEPPOL Catalogue Update Response 3.0 (T59)</title>
+    <inherit>ubl-applicationresponse-2.1</inherit>
+    <file source="sch/PEPPOLBIS-T59.sch" path="xsl/PEPPOLBIS-T59.xsl"/>
   </configuration>
   <configuration>
     <identifier>peppolbis-t76-base-3.0</identifier>
@@ -168,6 +183,22 @@
     <profileId>urn:fdc:peppol.eu:poacc:bis:catalogue_wo_response:3</profileId>
     <customizationId>urn:fdc:peppol.eu:poacc:trns:catalogue:3</customizationId>
     <inherit>peppolbis-t19-base-3.0</inherit>
+  </configuration>
+
+  <configuration>
+    <identifier>peppolbis-67</identifier>
+    <title>PEPPOL BIS Catalogue Price Update 3.0</title>
+    <profileId>urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</profileId>
+    <customizationId>urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3</customizationId>
+    <inherit>peppolbis-t21-base-3.0</inherit>
+  </configuration>
+
+  <configuration>
+    <identifier>peppolbis-67-response</identifier>
+    <title>PEPPOL BIS Catalogue Update Response 3.0</title>
+    <profileId>urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</profileId>
+    <customizationId>urn:fdc:peppol.eu:poacc:trns:catalogue_update_response:3</customizationId>
+    <inherit>peppolbis-t59-base-3.0</inherit>
   </configuration>
 
   <configuration>

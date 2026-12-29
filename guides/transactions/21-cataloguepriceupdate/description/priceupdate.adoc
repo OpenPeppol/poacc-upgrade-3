@@ -1,0 +1,22 @@
+[[prices]]
+== Price update
+
+Each catalogue price update line updates the price information of one line in the existing catalogue.
+The line identifier shall be the identifier of that line in the catalogue referred to in the related catalogue reference.
+A line identifier shall be used only once in a catalogue price update.
+
+Each line shall contain at least one price. The following elements can be stated with a price:
+
+* Quantity threshold, the minimum quantity from which the price applies.
+* Base quantity, the number of units to which the price applies.
+* Orderable unit factor rate, the factor by which the base price unit can be converted to the orderable unit.
+
+When a line contains more than one price, each price applies from the quantity stated as its quantity threshold.
+
+Item information such as name, description and classification is not part of the catalogue price update. It is changed by sending a catalogue.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-1-1.xml[tags=pricingupdate]
+----

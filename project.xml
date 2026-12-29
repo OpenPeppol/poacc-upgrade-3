@@ -12,6 +12,7 @@
     <Documentation path="profiles/28-ordering/">- Peppol BIS Ordering 3.3</Documentation>
     <Documentation path="profiles/1-catalogueonly/">- Peppol BIS Catalogue with response 3.1</Documentation>
     <Documentation path="profiles/64-catalogue-wo-response/">- Peppol BIS Catalogue without response 3.1</Documentation>
+    <Documentation path="profiles/67-cataloguepriceupdate-w-response/">- Peppol BIS Catalogue Price Update with response 3.0</Documentation>
     <Documentation path="profiles/30-despatchadvice/">- Peppol BIS Despatch Advice 3.1</Documentation>
     <Documentation path="profiles/18-punchout/">- Peppol BIS Punch Out 3.1</Documentation>
     <Documentation path="profiles/42-orderagreement/">- Peppol BIS Order Agreement 3.0</Documentation>
@@ -63,6 +64,16 @@
         <Type>Structure-1</Type>
         <Path>structure/syntax/ubl-catalogue-response.xml</Path>
         <Title>Peppol Catalogue Response transaction 3.0 (T58)</Title>
+    </Resource>
+    <Resource>
+        <Type>Structure-1</Type>
+        <Path>structure/syntax/ubl-cataloguepriceupdate.xml</Path>
+        <Title>Peppol Catalogue Price Update transaction 3.0 (T21)</Title>
+    </Resource>
+    <Resource>
+        <Type>Structure-1</Type>
+        <Path>structure/syntax/ubl-catalogue-update-response.xml</Path>
+        <Title>Peppol Catalogue Update Response transaction 3.0 (T59)</Title>
     </Resource>
     <Resource>
         <Type>Structure-1</Type>
@@ -138,6 +149,18 @@
         <Type>native:Schematron</Type>
         <Path>rules/sch/parts/PEPPOL-M-T58.sch</Path>
         <Title>Business rules for Peppol Catalogue Response transaction 3.0</Title>
+    </Resource>
+    <Resource>
+        <Identifier>T21</Identifier>
+        <Type>native:Schematron</Type>
+        <Path>rules/sch/parts/PEPPOL-M-T21.sch</Path>
+        <Title>Business rules for Peppol Catalogue Price Update transaction 3.0</Title>
+    </Resource>
+    <Resource>
+        <Identifier>T59</Identifier>
+        <Type>native:Schematron</Type>
+        <Path>rules/sch/parts/PEPPOL-M-T59.sch</Path>
+        <Title>Business rules for Peppol Catalogue Update Response transaction 3.0</Title>
     </Resource>
     <Resource>
         <Identifier>T16</Identifier>
@@ -349,6 +372,10 @@
     <Resource>
         <Type>Namespace-1</Type>
         <Path>structure/namespace/ubl-catalogue.xml</Path>
+    </Resource>
+    <Resource>
+        <Type>Namespace-1</Type>
+        <Path>structure/namespace/ubl-cataloguepriceupdate.xml</Path>
     </Resource>
     <Resource>
         <Type>Namespace-1</Type>

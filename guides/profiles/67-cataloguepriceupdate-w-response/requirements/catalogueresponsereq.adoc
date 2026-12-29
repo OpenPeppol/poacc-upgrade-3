@@ -1,0 +1,127 @@
+[[catalogue-update-response-transaction-information-requirements]]
+== Catalogue update response transaction information requirements
+
+[[general-1]]
+=== General
+
+[cols="1,5",options="header",]
+|====
+|*ID* a|
+
+*Requirement*
+
+
+a|
+
+tbr59-058
+
+
+ a|
+
+All transactions (catalogue price updates and responses) must contain all information necessary for its application, i.e. it shall not rely on the availability of external references such as a centralized repository of item information. To ease the processing of a catalogue price update or a response, as no external data sources are needed.
+
+
+a|
+
+tbr59-059
+
+
+ a|
+
+It must be possible to check the integrity and authentication of the information content and to audit these aspects of the content.
+To check that the catalogue price update or the response is authentic.
+
+
+|====
+
+[[header-1]]
+=== Header
+
+[cols="1,5",options="header",]
+|====
+|*ID* a|
+
+*Requirement*
+
+
+a|
+
+tbr59-061
+
+
+ a|
+
+A Catalogue update response must have an id, an issue date and optionally an issue time.
+
+
+a|
+
+tbr59-062
+
+
+ a|
+
+A Catalogue update response must refer to the id of the catalogue transaction it is responding to.
+
+
+a|
+
+tbr59-013
+
+
+a|
+The issuer of the response has to be specified. This is the Catalogue Receiver. To
+check, if the response comes from the correct Catalogue Receiver.
+
+a|
+
+tbr59-015
+
+
+a|
+The receiver of the response has to be specified. The receiver is the Catalogue
+Provider. To check, if the response was sent to the correct Catalogue Provider.
+
+a|
+
+tbr59-016
+
+
+a|
+It has to be specified if the update was accepted or rejected by the receiver of the
+update. It is the update receiver’s responsibility to compile the received catalogue
+update into a catalogue and confirm action through accept or reject.
+
+a|
+
+tbr59-017
+
+
+a|
+If the update was rejected the (business) reason for the rejection has to be
+specified. E.g., the update does not conform to the framework agreement.
+
+a|
+
+tbr59-024
+
+
+a|
+It is the Catalogue Receiver responsibility that data contained in the response
+transaction is valid from a technical as well as a business point of view. As it is the
+Catalogue Receiver responsibility to confirm the reception of the catalogue/price
+update (cf. Tbr19-022)
+
+
+a|
+
+tbr59-025
+
+
+a|
+It is the Catalogue Providers responsibility to compile received responses into his
+procurement system. As the Catalogue Provider receives the confirmation.
+
+
+
+|====

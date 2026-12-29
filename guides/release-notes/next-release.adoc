@@ -1,0 +1,16 @@
+= Next release
+[horizontal]
+Release date:: To be decided
+* Date of member review: To be decided
+* Date of publication: To be decided
+* Mandatory to use from: To be decided
+
+== New BIS documents
+* Added new document - BIS Catalogue Price Update with response 3.0 (Profile 67) with the following transactions:
+** New transaction - Peppol Catalogue Price Update transaction 3.0 (T21)
+** New transaction - Peppol Catalogue Update Response transaction 3.0 (T59)
+
+== New transactions
+* Peppol Catalogue Price Update transaction 3.0 (T21)
+* Peppol Catalogue Update Response transaction 3.0 (T59)
+

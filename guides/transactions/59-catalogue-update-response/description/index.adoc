@@ -1,0 +1,37 @@
+[[description-of-the-catalogue-update-response-message]]
+=  Description of the catalogue update response message
+
+[[response-decision]]
+== Decision and reference to the catalogue price update
+
+The catalogue update response states the decision of the receiver and identifies the catalogue price update that the decision applies to.
+
+The decision is given as a response code:
+
+[cols="1,4",options="header"]
+|====
+|Code |Meaning
+|AP |The catalogue price update is accepted.
+|RE |The catalogue price update is rejected.
+|====
+
+Other codes of the response code list are not used in this BIS.
+
+The document reference contains the identifier of the catalogue price update, and its version when the catalogue price update states one.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-2-1.xml[tags=response]
+----
+
+[[response-reason]]
+== Reason for a rejection
+
+When a catalogue price update is rejected, the reason for the rejection can be given as a note.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-2-1.xml[tags=note]
+----

@@ -1,0 +1,24 @@
+
+[[prof-67]]
+= Customization and Profile identifiers
+
+In the table below you will find the values to be used as the specification identifier and the business process type for this profile
+
+[cols="3s,2,6", options="header"]
+|===
+| Type
+| Element
+| Value
+
+| Catalogue Price Update (Trdm21)
+| `cbc:CustomizationID`
+| urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3
+
+| Catalogue Update Response (Trdm59)
+| `cbc:CustomizationID`
+| urn:fdc:peppol.eu:poacc:trns:catalogue_update_response:3
+
+| Both transactions
+| `cbc:ProfileID`
+| urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3
+|===

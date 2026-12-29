@@ -1,0 +1,17 @@
+[[cataloguepriceupdate-business-rules]]
+= Catalogue price update business rules
+
+[cols="1,4,1",options="header",]
+|====
+|*Rule ID* |*Rule* |*error level*
+|PEPPOL-T21-R001 |A validity period end date SHALL be later or equal to a validity period start date |fatal
+|PEPPOL-T21-R005 |A catalogue price update provider SHALL contain the full name or an identifier |fatal
+|PEPPOL-T21-R006 |A catalogue price update receiver SHALL contain the full name or an identifier |fatal
+|PEPPOL-T21-R008 |Quantity threshold SHALL NOT be negative |fatal
+|PEPPOL-T21-R009 |A catalogue price update supplier SHALL contain the full name or an identifier |fatal
+|PEPPOL-T21-R010 |A catalogue price update customer SHALL contain the full name or an identifier |fatal
+|PEPPOL-T21-R011 |Prices of items SHALL NOT be negative |fatal
+|PEPPOL-T21-R012 |Each catalogue price update line SHALL have a line identifier that is unique within the catalogue price update |fatal
+|PEPPOL-T21-R017 |A catalogue price update transaction SHALL use profile catalogue price update with response |fatal
+|PEPPOL-T21-R018 |Specification identifier SHALL start with the value 'urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3' |fatal
+|====

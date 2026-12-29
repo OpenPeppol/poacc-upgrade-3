@@ -1,0 +1,18 @@
+[[specific-openpeppol-requirements]]
+= Specific OpenPeppol requirements
+
+[cols="1,2,3",options="header",]
+|====
+|*ID:* |*Business term:* |*Description:*
+| |*HEADER LEVEL:* |
+|*OP-T21-019* |*General payment condition* |A Catalogue price update must support the use of general payment condition.
+|*OP-T21-021* |*Buyers contact person ID* |A catalogue price update must support the use of ID for buyers contact person.
+Normally used for “Your reference”.
+|*OP-T21-028* |*Party legal entity for provider* |A catalogue price update must support the use of party legal entity for provider.
+Used to specify the legal entity of the provider.
+|*OP-T21-029* |*Postal address for provider* |In order to specify exactly who is the provider, the postal address for provider party must be supported in a catalogue price update
+|*OP-T21-030* |*Party legal entity for receiver* |A catalogue price update must support the use of party legal entity for receiver.
+Used to specify the legal entity of the receiver.
+|*OP-T21-031* |*Postal address for receiver* |In order to specify exactly who is the receiver, the postal address for receiver party must be supported in a catalogue price update
+|*OP-T21-032* |*Issue date for referenced contract* |A catalogue price update must support the use of issuedate for the referenced contract.
+|====

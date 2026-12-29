@@ -1,0 +1,18 @@
+[[description-of-selected-parts-of-the-catalogue-price-update-message]]
+=  Description of selected parts of the catalogue price update message
+
+:leveloffset: +1
+
+include::parties.adoc[]
+
+:leveloffset: -1
+
+include::identification.adoc[]
+
+include::references.adoc[]
+
+include::validity.adoc[]
+
+include::priceupdate.adoc[]
+
+include::processing.adoc[]

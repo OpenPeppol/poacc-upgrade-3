@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Catalogue price update with one line where the price applies to a base quantity of 12 units. Illustrates use case 2 together with CatalogueUpdateResponse_Example-2.xml. -->
+<CataloguePricingUpdate
+	xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2"
+	xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+	xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3</cbc:CustomizationID>
+	<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</cbc:ProfileID>
+	<cbc:ID>4353</cbc:ID>
+	<cbc:Name>Spring catalogue price update</cbc:Name>
+	<cbc:IssueDate>2022-01-15</cbc:IssueDate>
+	<cbc:IssueTime>12:00:00</cbc:IssueTime>
+	<cbc:RevisionDate>2022-01-20</cbc:RevisionDate>
+	<cbc:RevisionTime>09:30:00</cbc:RevisionTime>
+	<cbc:Note>The price update is valid from February 1.</cbc:Note>
+	<cbc:Description>Annual price update according to contract</cbc:Description>
+	<cbc:VersionID>2.1</cbc:VersionID>
+	<cac:ValidityPeriod>
+		<cbc:StartDate>2022-02-01</cbc:StartDate>
+		<cbc:EndDate>2023-01-31</cbc:EndDate>
+	</cac:ValidityPeriod>
+	<cac:RelatedCatalogueReference>
+		<cbc:ID>RCR1234</cbc:ID>
+	</cac:RelatedCatalogueReference>
+	<cac:ReferencedContract>
+		<cbc:ID>CRT1387</cbc:ID>
+	</cac:ReferencedContract>
+	<cac:ProviderParty>
+		<cbc:EndpointID schemeID="0192">123456785</cbc:EndpointID>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="0088">5790000435951</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>Erhvervsstyrelsen</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<cbc:StreetName>Langelinie Allé</cbc:StreetName>
+			<cbc:CityName>København</cbc:CityName>
+			<cbc:PostalZone>2100</cbc:PostalZone>
+			<cac:Country>
+				<cbc:IdentificationCode>DK</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>Erhvervsstyrelsen</cbc:RegistrationName>
+			<cbc:CompanyID schemeID="0184">DK16356709</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>Kundecenter</cbc:Name>
+			<cbc:Telephone>72200030</cbc:Telephone>
+			<cbc:ElectronicMail>erst@erst.dk</cbc:ElectronicMail>
+		</cac:Contact>
+	</cac:ProviderParty>
+	<cac:ReceiverParty>
+		<cbc:EndpointID schemeID="0088">5798000012349</cbc:EndpointID>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="0184">DK88776655</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>Buyer organization</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<cbc:StreetName>Vesterbrogade 1</cbc:StreetName>
+			<cbc:CityName>Aarhus</cbc:CityName>
+			<cbc:PostalZone>8000</cbc:PostalZone>
+			<cac:Country>
+				<cbc:IdentificationCode>DK</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>Buyer organization</cbc:RegistrationName>
+			<cbc:CompanyID schemeID="0184">DK88776655</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+		<cac:Contact>
+			<cbc:Name>Purchasing department</cbc:Name>
+			<cbc:Telephone>70123456</cbc:Telephone>
+			<cbc:ElectronicMail>purchasing@example.com</cbc:ElectronicMail>
+		</cac:Contact>
+	</cac:ReceiverParty>
+	<cac:SellerSupplierParty>
+		<cac:Party>
+			<cbc:EndpointID schemeID="0192">123456785</cbc:EndpointID>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="0088">5790000435951</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>Erhvervsstyrelsen</cbc:Name>
+			</cac:PartyName>
+			<cac:PostalAddress>
+				<cbc:StreetName>Langelinie Allé</cbc:StreetName>
+				<cbc:CityName>København</cbc:CityName>
+				<cbc:PostalZone>2100</cbc:PostalZone>
+				<cac:Country>
+					<cbc:IdentificationCode>DK</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:PostalAddress>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>Erhvervsstyrelsen</cbc:RegistrationName>
+				<cbc:CompanyID schemeID="0184">DK16356709</cbc:CompanyID>
+			</cac:PartyLegalEntity>
+			<cac:Contact>
+				<cbc:Name>Kundecenter</cbc:Name>
+				<cbc:Telephone>72200030</cbc:Telephone>
+				<cbc:ElectronicMail>erst@erst.dk</cbc:ElectronicMail>
+			</cac:Contact>
+		</cac:Party>
+	</cac:SellerSupplierParty>
+	<cac:ContractorCustomerParty>
+		<cac:Party>
+			<cbc:EndpointID schemeID="0088">5798000012349</cbc:EndpointID>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="0184">DK88776655</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>Buyer organization</cbc:Name>
+			</cac:PartyName>
+			<cac:Contact>
+				<cbc:Name>Purchasing department</cbc:Name>
+				<cbc:Telephone>70123456</cbc:Telephone>
+				<cbc:ElectronicMail>purchasing@example.com</cbc:ElectronicMail>
+			</cac:Contact>
+		</cac:Party>
+	</cac:ContractorCustomerParty>
+	<cac:TradingTerms>
+		<cbc:Information>Net within 30 days</cbc:Information>
+	</cac:TradingTerms>
+	<cac:CataloguePricingUpdateLine>
+		<cbc:ID>1</cbc:ID>
+		<cac:RequiredItemLocationQuantity>
+			<cbc:MinimumQuantity unitCode="EA">1</cbc:MinimumQuantity>
+			<cac:Price>
+				<cbc:PriceAmount currencyID="EUR">120.00</cbc:PriceAmount>
+				<cbc:BaseQuantity unitCode="EA">12</cbc:BaseQuantity>
+				<cbc:OrderableUnitFactorRate>1</cbc:OrderableUnitFactorRate>
+			</cac:Price>
+		</cac:RequiredItemLocationQuantity>
+	</cac:CataloguePricingUpdateLine>
+</CataloguePricingUpdate>

@@ -1,0 +1,8 @@
+[[namespaces]]
+= Namespaces
+
+
+include::../../../transactions/21-cataloguepriceupdate/technical/namespace.adoc[]
+
+include::../../../transactions/59-catalogue-update-response/technical/namespace.adoc[]
+

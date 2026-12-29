@@ -1,0 +1,204 @@
+[[information-requirements]]
+= Information requirements
+
+[[cataloguepriceupdate-transaction-business-requirements]]
+== Catalogue price update transaction business requirements
+
+[[general]]
+=== General
+
+[cols="1,5",options="header",]
+|====
+a|
+
+*ID*
+
+
+ a|
+
+*Requirement*
+
+
+a|
+
+tbr21-002
+
+
+ a|
+
+The data content of the catalogue update must contain products/services from one
+Supplier only. Because the Catalogue Price Update With Response profile allows only one supplier.
+
+a|
+
+tbr21-058
+
+
+ a|
+
+All transaction (catalogue price update and responses) must contain all information necessary for its application i.e. it shall not rely on the availability of external references such as a centralised repository of item information.
+To ease the processing of a catalogue or a response, as no external data sources are needed.
+
+
+a|
+
+tbr21-059
+
+
+ a|
+
+It must be possible to check the integrity and authentication of the information content and to audit these aspects of the content.
+To check that the catalogue or the response is authentic.
+
+
+|====
+
+[[header]]
+=== Header
+
+[cols="1,5",options="header",]
+|====
+a|
+
+*ID*
+
+
+ a|
+
+*Requirement*
+
+
+a|
+
+tbr21-071
+
+
+ a|
+
+A catalogue price update transaction must contain an identifier for the catalogue it represents or updates
+
+
+a|
+
+tbr21-001
+
+
+ a|
+
+An indicator for the catalogue revision may be specified.
+To support updating the catalogue after the first submission a revision indicator is sometimes needed to differentiate the catalogue versions.
+This indicator ensures the catalogue provider (CP) and catalogue receiver (CR) always refer to the correct and valid version of the catalogue.
+
+
+a|
+
+tbr21-003
+
+
+ a|
+
+It must be possible to specify the period of time the catalogue is valid.
+A catalogue without a stated validity period is assumed to be valid until it is cancelled.
+Sometimes products are offered only for a certain period of time or the prices for the product are assured to be fixed by the CP only during this period of time.
+
+
+a|
+
+tbr21-007
+
+
+ a|
+
+The party providing the catalogue must be specified.
+To check, if the catalogue comes from or is sent on behalf of the right CP.
+The party may be the supplier or a dedicated third party acting on behalf of the supplier.
+
+
+a|
+
+tbr21-010
+
+
+ a|
+
+The party receiving the catalogue must be specified.
+To check, if the catalogue sent to the same CR as specified in the catalogue.
+
+
+a|
+
+tbr21-015
+
+
+ a|
+
+It must be possible to specify who offers the items described in the catalogue and how this party can be contacted (mail, e-mail, phone, etc.). Only one supplier is allowed to be specified.
+As the catalogue provider can differ from the supplier itself, e.g., the supplier outsourced all catalogue services to a catalogue provider, the supplier has to be specified as well.
+This party is the actual Economic Operator the Contracting Authority is doing business with.
+
+
+a|
+
+tbr21-062
+
+
+ a|
+
+A catalogue price update must have information that makes it possible to reference specific instances of the catalogue.
+
+
+a|
+
+tbr21-066
+
+
+ a|
+
+The party that sells the products that are listed in the catalogue must be identifiable with information including name, address, identifiers as well as contact information.
+
+
+a|
+
+tbr21-067
+
+
+ a|
+
+The party that is allowed to buy the products that are listed in the catalogue must be identifiable with information including name and identifiers as well as contact information.
+
+
+
+
+|====
+
+[[line]]
+=== Line
+
+[cols="1,5",options="header",]
+|====
+|*ID* a|
+
+*Requirement*
+
+
+a|
+
+tbr21-040
+
+
+ a|
+
+Each line in a catalogue price update must identify the catalogue line whose price information is updated.
+
+
+a|
+
+tbr21-034
+
+
+ a|
+
+It must be possible to state the price of the item, the quantity the price applies to, the minimum quantity that can be ordered and the factor for converting the price unit to the orderable unit.
+
+
+|====

@@ -1,0 +1,20 @@
+[[references]]
+== Reference to the catalogue and the contract
+
+A catalogue price update always applies to an existing catalogue.
+The catalogue is identified in the related catalogue reference, using the identifier of the catalogue that was previously sent to the receiver.
+The related catalogue reference is mandatory.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-1-1.xml[tags=ref-catalogue]
+----
+
+The contract or framework agreement that the catalogue is based on can be stated in the referenced contract.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-1-1.xml[tags=ref-contract]
+----

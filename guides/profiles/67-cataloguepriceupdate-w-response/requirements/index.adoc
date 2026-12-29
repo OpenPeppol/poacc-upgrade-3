@@ -1,0 +1,14 @@
+[[business-requirements]]
+= Business requirements
+
+
+:leveloffset: +1
+
+include::transaction.adoc[]
+
+include::processreq.adoc[]
+include::informationreq.adoc[]
+include::catalogueresponsereq.adoc[]
+include::openpeppolreq.adoc[]
+
+:leveloffset: -1

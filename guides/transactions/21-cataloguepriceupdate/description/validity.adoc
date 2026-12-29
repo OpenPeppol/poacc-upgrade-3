@@ -1,0 +1,13 @@
+[[validity-period]]
+== Validity period
+
+The validity period states the period during which the updated prices are valid and can be used for trade.
+The validity period is mandatory. The start date and the end date are each optional, but at least one of the two dates shall be stated.
+If both a start date and an end date are given, the end date shall be later than or equal to the start date.
+The validity period applies to all lines of the catalogue price update.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-1-1.xml[tags=validity]
+----

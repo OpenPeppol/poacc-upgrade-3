@@ -1,0 +1,29 @@
+[[principles-and-prerequisites]]
+= Principles and prerequisites
+
+[[business-process-in-scope]]
+== Business Process in scope
+
+This Peppol BIS supports a process for suppliers to send a catalogue price update and for buyers to return a catalogue update response.
+It is intended to support transmission of electronic catalogue price update messages for processing in semi-automated processes by the receiver.
+A catalogue price update does not repeat the item information of the catalogue. It refers to the catalogue and to the catalogue lines whose prices are updated.
+Updated prices can be used as basis for automated processing of ordering and invoicing.
+
+include::scope.adoc[]
+
+
+:leveloffset: +1
+
+include::benefits.adoc[]
+
+include::parties.adoc[]
+
+The following diagrams link the business processes to the roles performed by the Business Partners:
+
+include::../{catalogue-path}/roles/roles.adoc[]
+
+include::../{response-path}/roles/roles.adoc[]
+
+include::../../../shared/files/interoperability.adoc[]
+
+:leveloffset: -1

@@ -1,0 +1,17 @@
+The intended scope for this BIS is:
+
+* B2B and B2G
+* Common business processes for cross industry and cross border procurement
+* Regional procurement within EU and EEA
+* For supporting purchase of goods and services and/or services that can be itemized.
+
+This Peppol BIS supports a set of “common use cases / process”. These are processes that are used widely or understood as being relevant for most companies.
+
+The main activities supported by this BIS are:
+
+* Updating the prices of items in an existing catalogue
+* Maintaining the prices of a framework contract
+* Accepting or rejecting a catalogue price update
+
+This Peppol BIS supports requirements by providing elements for information needed to meet the requirement.
+This BIS also provides a set of business rules to clarify content and implementers can use them as basis for validation where it provides business value.

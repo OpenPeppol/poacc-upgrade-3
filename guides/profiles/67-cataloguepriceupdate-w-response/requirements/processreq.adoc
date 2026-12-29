@@ -1,0 +1,126 @@
+[[process-requirements]]
+= Process requirements
+
+[cols="1,5",options="header",]
+|====
+a|
+
+*ID*
+
+
+ a|
+
+*Requirement*
+
+
+a|
+
+bpr-cpu-071
+
+
+ a|
+
+The catalogue price update should be regarded as the Sellers standing offer, and the Seller is thereby obligated to supply the catalogue items according to the terms identified in the catalogue.
+
+
+a|
+
+bpr-cpu-072
+
+
+ a|
+
+Catalogue price update transactions are subordinate to the contracts/agreements on which they are based.
+
+
+a|
+
+bpr-cpu-073
+
+
+ a|
+
+The Seller is obligated to provide catalogue price update transactions updating items when item attributes change in the targeted catalogue, according to agreements.
+
+
+a|
+
+bpr-cpu-074
+
+
+ a|
+
+The receiver can reject a transaction if it does not conform to the agreement under which the transaction is delivered.
+
+
+a|
+
+bpr-cpu-075
+
+
+ a|
+
+A receiver must accept and implement a transaction if it conforms to an agreement.
+
+
+a|
+
+bpr-cpu-055
+
+
+ a|
+
+The Catalogue Provider sends a transaction to establish or maintain a catalogue at the Catalogue Receiver side.
+
+
+a|
+
+bpr-cpu-052
+
+
+ a|
+
+The Catalogue Receiver has to confirm that he received the catalogue price update and that he accepts or rejects the catalogue price update, by sending a Catalogue update response message, in order to testify on the business level that the provided catalogue price update complies with the agreement under which the catalogue price update is provided.
+
+
+a|
+
+bpr-cpu-051
+
+
+ a|
+
+It is the Catalogue Provider's responsibility that data contained in the catalogue price update transaction is valid from a technical as well as a business point of view, as, it is the task of the Catalogue Provider to gather and to compile the data for the catalogue price update at the selling side.
+
+
+a|
+
+bpr-cpu-054
+
+
+ a|
+
+It is the Catalogue Receiver's responsibility to compile received catalogue price update transactions into a catalogue, as it is the task of the Catalogue Receiver to incorporate the catalogue data in the procurement systems at the buying side.
+
+
+a|
+
+bpr-cpu-060
+
+
+ a|
+
+It is the Catalogue Receivers responsibility that data contained in the response transaction is valid from a technical as well as a business point of view, as it is his responsibility to confirm the reception of the catalogue price update.
+
+
+a|
+
+bpr-cpu-061
+
+
+ a|
+
+It is the Catalogue Providers responsibility to compile received responses into his system.
+
+
+|====

@@ -1,0 +1,11 @@
+[[business-rules]]
+= Business Rules
+
+:leveloffset: +1
+
+include::cataloguepriceupdatebr.adoc[]
+include::catalogueupdateresponsebr.adoc[]
+include::codelistbr.adoc[]
+
+
+:leveloffset: -1

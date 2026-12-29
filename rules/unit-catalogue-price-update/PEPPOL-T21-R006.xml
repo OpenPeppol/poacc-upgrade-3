@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t21-base-3.0">
+	<assert>
+		<description>Verify Catalogue Price Update receiver name or identifier is specified</description>
+		<scope>PEPPOL-T21-R006</scope>
+	</assert>
+
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T21-R006</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ReceiverParty>
+					<cac:PartyIdentification>
+						<cbc:ID schemeID="0088">5790000435951</cbc:ID>
+					</cac:PartyIdentification>
+					<cac:PartyName>
+						<cbc:Name>ABC Supplier Ltd.</cbc:Name>
+					</cac:PartyName>
+			</cac:ReceiverParty>
+
+		</CataloguePricingUpdate>
+	</test>
+
+	<test id="2">
+		<assert>
+			<success>PEPPOL-T21-R006</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ReceiverParty>
+					<cac:PartyIdentification>
+						<cbc:ID schemeID="0088">5790000435951</cbc:ID>
+					</cac:PartyIdentification>
+			</cac:ReceiverParty>
+
+		</CataloguePricingUpdate>
+	</test>
+
+	<test id="3">
+		<assert>
+			<success>PEPPOL-T21-R006</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ReceiverParty>
+					<cac:PartyName>
+						<cbc:Name>ABC Supplier Ltd.</cbc:Name>
+					</cac:PartyName>
+			</cac:ReceiverParty>
+
+		</CataloguePricingUpdate>
+	</test>
+
+	<test id="4">
+		<assert>
+			<error>PEPPOL-T21-R006</error>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:ReceiverParty>
+			</cac:ReceiverParty>
+
+		</CataloguePricingUpdate>
+	</test>
+
+</testSet>

@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Structure xmlns="urn:fdc:difi.no:2017:vefa:structure-1">
+	<Term>CataloguePricingUpdate</Term>
+
+	<Property key="sch:prefix">PEPPOL-T21</Property>
+	<Property key="sch:identifier">T21-basic</Property>
+
+	<Namespace prefix="ubl">urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2</Namespace>
+	<Namespace prefix="cac">urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2</Namespace>
+	<Namespace prefix="cbc">urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2</Namespace>
+	<Document>
+		<Term>ubl:CataloguePricingUpdate</Term>
+		<Element>
+			<Term>cbc:CustomizationID</Term>
+			<Name>Specification identification</Name>
+			<Description>Identifies the specification of content and rules that apply to the transaction.</Description>
+			<DataType>Identifier</DataType>
+			<Reference type="BUSINESS_TERM">tir21-001</Reference>
+			<Reference type="RULE">PEPPOL-T21-R018</Reference>
+			<Value type="EXAMPLE">urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3</Value>
+		</Element>
+		<Element>
+			<Term>cbc:ProfileID</Term>
+			<Name>Business process type identifier</Name>
+			<Description>Identifies the BII profile or business process context in which the
+				transaction appears. Values to be used are urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</Description>
+			<DataType>Identifier</DataType>
+			<Reference type="BUSINESS_TERM">tir21-002</Reference>
+			<Reference type="RULE">PEPPOL-T21-R017</Reference>
+			<Value type="FIXED">urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</Value>
+		</Element>
+		<Element>
+			<Term>cbc:ID</Term>
+			<Name>Catalogue price update identifier</Name>
+			<Description>A catalogue price update instance must contain an identifier which enables the document instance to be uniquely referenced for various purposes including referencing between transactions that are part of the same process.</Description>
+			<DataType>Identifier</DataType>
+			<Reference type="BUSINESS_TERM">tir21-003</Reference>
+			<Value type="EXAMPLE">CPU-01</Value>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cbc:Name</Term>
+			<Name>Catalogue price update name</Name>
+			<Description>A name of the catalogue price update for general reference. E.g. "Spring catalogue price update"</Description>
+			<DataType>Text</DataType>
+			<Reference type="BUSINESS_TERM">tir21-004</Reference>
+			<Value type="EXAMPLE">Spring catalogue price update</Value>
+		</Element>
+		<Element>
+			<Term>cbc:IssueDate</Term>
+			<Name>Catalogue price update issue date</Name>
+			<Description>The date on which the catalogue price update instance was issued. Format = "YYYY-MM-DD"</Description>
+			<DataType>Date</DataType>
+			<Reference type="BUSINESS_TERM">tir21-005</Reference>
+			<Value type="EXAMPLE">2018-05-31</Value>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cbc:IssueTime</Term>
+			<Name>Catalogue price update issue time</Name>
+			<Description>The time at which the transaction instance was issued.</Description>
+			<DataType>Time</DataType>
+			<Reference type="BUSINESS_TERM">tir21-006</Reference>
+			<Value type="EXAMPLE">10:34:21</Value>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cbc:RevisionDate</Term>
+			<Name>Catalogue price update revision date</Name>
+			<Description>The date on which the catalogue price update was revised. Format = "YYYY-MM-DD"</Description>
+			<DataType>Date</DataType>
+			<Reference type="BUSINESS_TERM">tir21-007</Reference>
+			<Value type="EXAMPLE">2018-05-31</Value>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cbc:RevisionTime</Term>
+			<Name>Catalogue price update revision time</Name>
+			<Description>The time at which the catalogue price update was revised.</Description>
+			<DataType>Time</DataType>
+			<Reference type="BUSINESS_TERM">tir21-008</Reference>
+			<Value type="EXAMPLE">10:34:21</Value>
+		</Element>
+		<Element cardinality="0..n">
+			<Term>cbc:Note</Term>
+			<Name>Catalogue price update textual notes</Name>
+			<Description>Used to make any comments or instructions relevant to the catalogue price update.</Description>
+			<DataType>Text</DataType>
+			<Reference type="BUSINESS_TERM">tir21-009</Reference>
+			<Value type="EXAMPLE">Additional instructions</Value>
+		</Element>
+		<Element cardinality="0..n">
+			<Term>cbc:Description</Term>
+			<Name>Catalogue price update description</Name>
+			<Description>Used to make any description or instructions relevant to the price update.</Description>
+			<DataType>Text</DataType>
+			<Reference type="BUSINESS_TERM">tir21-010</Reference>
+			<Value type="EXAMPLE">Additional instructions</Value>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cbc:VersionID</Term>
+			<Name>Catalogue price update version</Name>
+			<Description>The version of the catalogue price update.</Description>
+			<DataType>Text</DataType>
+			<Reference type="BUSINESS_TERM">tir21-011</Reference>
+			<Value type="EXAMPLE">v2</Value>
+		</Element>
+		<Element>
+			<Term>cac:ValidityPeriod</Term>
+			<Name>Catalogue price update validity period</Name>
+			<Description>The period during which the updated prices are valid and can be used for trade.</Description>
+			<Reference type="BUSINESS_TERM">tir21-012</Reference>
+			<Reference type="RULE">PEPPOL-T21-R001</Reference>
+			<Element cardinality="0..1">
+				<Term>cbc:StartDate</Term>
+				<Name>Period start date</Name>
+				<Description>The date on which the period starts. The start dates counts as part of
+                    the period.</Description>
+				<DataType>Date</DataType>
+				<Reference type="BUSINESS_TERM">tir21-013</Reference>
+				<Value type="EXAMPLE">2018-05-31</Value>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cbc:EndDate</Term>
+				<Name>Period end date</Name>
+				<Description>The date on which the period ends. The end date counts as part of the
+                    period.</Description>
+				<DataType>Date</DataType>
+				<Reference type="BUSINESS_TERM">tir21-014</Reference>
+				<Value type="EXAMPLE">2019-05-31</Value>
+			</Element>
+		</Element>
+		<Element>
+			<Term>cac:RelatedCatalogueReference</Term>
+			<Name>Related catalogue reference</Name>
+			<Description>The identification of the catalogue to which this price update applies.</Description>
+			<Element>
+				<Term>cbc:ID</Term>
+				<Name>Related catalogue identifier</Name>
+				<Description>A reference that uniquely identifies the catalogue to which this price update applies.</Description>
+				<DataType>Document reference</DataType>
+				<Reference type="BUSINESS_TERM">tir21-015</Reference>
+				<Value type="EXAMPLE">Cat-01</Value>
+			</Element>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cac:ReferencedContract</Term>
+			<Name>Contract reference</Name>
+			<Description>The identification of a contract.</Description>
+			<Element>
+				<Term>cbc:ID</Term>
+				<Name>Contract identifier</Name>
+				<Description>A reference that uniquely identifies a contract that relates to this transaction.</Description>
+				<DataType>Document reference</DataType>
+				<Reference type="BUSINESS_TERM">tir21-016</Reference>
+				<Value type="EXAMPLE">Contract-01</Value>
+			</Element>
+		</Element>
+		<Element>
+			<Term>cac:ProviderParty</Term>
+			<Name>Catalogue price update provider</Name>
+			<Description>The party that sends the catalogue price update. The seller or a catalogue repository.</Description>
+			<Element>
+				<Term>cbc:EndpointID</Term>
+				<Name>Provider party electronic address</Name>
+				<Description>Identifies the provider party's electronic address</Description>
+				<DataType>Identifier</DataType>
+				<Reference type="BUSINESS_TERM">tir21-017</Reference>
+				<Attribute>
+					<Term>schemeID</Term>
+					<Name>Scheme identifier</Name>
+					<Description>Scheme identifier for the electronic address</Description>
+					<Reference type="CODE_LIST">eas</Reference>
+					<Value type="EXAMPLE">0088</Value>
+				</Attribute>
+				<Value type="EXAMPLE">7300010000001</Value>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PartyIdentification</Term>
+				<Name>Party Identification</Name>
+				<Reference type="RULE">PEPPOL-T21-R005</Reference>
+				<Element>
+					<Term>cbc:ID</Term>
+					<Name>Catalogue Provider identifier</Name>
+					<Description>Use in the absence of or in addition to Party Name. Use an
+                        identifier known to the document recipient.</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-018</Reference>
+					<Attribute usage="Optional">
+						<Term>schemeID</Term>
+						<Name>Scheme identifier</Name>
+						<Description>Scheme identifier of the Provider identification</Description>
+						<Reference type="CODE_LIST">ICD</Reference>
+						<Value type="EXAMPLE">0184</Value>
+					</Attribute>
+					<Value type="EXAMPLE">12345678</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PartyName</Term>
+				<Name>Party name</Name>
+				<Reference type="RULE">PEPPOL-T21-R005</Reference>
+				<Element>
+					<Term>cbc:Name</Term>
+					<Name>Catalogue Provider name</Name>
+					<Description>Use in the absence of or in addition to Party Identifier.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-019</Reference>
+					<Value type="EXAMPLE">Provider Party name</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PostalAddress</Term>
+				<Name>Provider Postal Address</Name>
+				<Description>A group of business terms providing information about the address of the catalogue price update Provider.</Description>
+				<Reference type="BUSINESS_TERM">tir21-020</Reference>
+				<Element cardinality="0..1">
+					<Term>cbc:StreetName</Term>
+					<Name>Address line 1</Name>
+					<Description>The main address line in a postal address usually the street name
+                        and number.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-021</Reference>
+					<Value type="EXAMPLE">Main street 1</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:CityName</Term>
+					<Name>City</Name>
+					<Description>The common name of the city where the postal address is. The name
+                        is written in full rather than as a code.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-022</Reference>
+					<Value type="EXAMPLE">London</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:PostalZone</Term>
+					<Name>Post code</Name>
+					<Description>The identifier for an addressable group of properties according to
+                        the relevant national postal service, such as a ZIP code or Post
+                        Code.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-023</Reference>
+					<Value type="EXAMPLE">N12 W34</Value>
+				</Element>
+				<Element>
+					<Term>cac:Country</Term>
+					<Name>Country</Name>
+					<Element>
+						<Term>cbc:IdentificationCode</Term>
+						<Name>Catalogue Provider Country code</Name>
+						<Description>A code that identifies the country. The lists of valid
+							countries are registered with the ISO 3166-1 Maintenance agency,
+							"Codes for the representation of names of countries and their
+							subdivisions". Codes must be according to the alpha-2
+							representation.</Description>
+						<DataType>Code</DataType>
+						<Reference type="BUSINESS_TERM">tir21-024</Reference>
+						<Reference type="CODE_LIST">ISO3166</Reference>
+						<Value type="EXAMPLE">DK</Value>
+					</Element>
+				</Element>
+			</Element>
+			<Element>
+				<Term>cac:PartyLegalEntity</Term>
+				<Name>Party Legal Entity</Name>
+				<Element>
+					<Term>cbc:RegistrationName</Term>
+					<Name>Provider legal registration name</Name>
+					<Description>The name under which the provider is legally
+                        registered.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-025</Reference>
+					<Value type="EXAMPLE">Provider Party name</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:CompanyID</Term>
+					<Name>Provider legal registration identifier</Name>
+					<Description>A catalogue price update may contain the identifier assigned to the party by
+                        the national company registrar.</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-026</Reference>
+					<Attribute usage="Optional">
+						<Term>schemeID</Term>
+						<Name>Provider legal registration identifier identification scheme identifier</Name>
+						<Description>The identification scheme identifier of the provider legal registration identifier.</Description>
+						<Reference type="CODE_LIST">ICD</Reference>
+						<Value type="EXAMPLE">0002</Value>
+					</Attribute>
+					<Value type="EXAMPLE">8346294</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:Contact</Term>
+				<Name>Catalogue provider contact</Name>
+				<Element cardinality="0..1">
+					<Term>cbc:Name</Term>
+					<Name>Contact person name</Name>
+					<Description>The name of the contact person.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-027</Reference>
+					<Value type="EXAMPLE">Ole Olsen</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:Telephone</Term>
+					<Name>Contact telephone number</Name>
+					<Description>A phone number for the contact person. If the person has a
+						direct number, this is that number.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-028</Reference>
+					<Value type="EXAMPLE">90123456</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:ElectronicMail</Term>
+					<Name>Contact email address</Name>
+					<Description>The e-mail address for the contact person. If the person has a
+						direct e-mail this is that email.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-029</Reference>
+					<Value type="EXAMPLE">ole.olsen@supplier.no</Value>
+				</Element>
+			</Element>
+		</Element>
+		<Element>
+			<Term>cac:ReceiverParty</Term>
+			<Name>Catalogue price update receiver</Name>
+			<Description>The party to which the catalogue price update is sent. Buyer or a catalogue repository on his behalf.</Description>
+			<Element>
+				<Term>cbc:EndpointID</Term>
+				<Name>Receiver party electronic address</Name>
+				<Description>Identifies the receiver party's electronic address</Description>
+				<DataType>Identifier</DataType>
+				<Reference type="BUSINESS_TERM">tir21-030</Reference>
+				<Attribute>
+					<Term>schemeID</Term>
+					<Name>Scheme identifier</Name>
+					<Description>Scheme identifier for the electronic address</Description>
+					<Reference type="CODE_LIST">eas</Reference>
+					<Value type="EXAMPLE">0088</Value>
+				</Attribute>
+				<Value type="EXAMPLE">7300010000001</Value>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PartyIdentification</Term>
+				<Name>Party Identification</Name>
+				<Reference type="RULE">PEPPOL-T21-R006</Reference>
+				<Element>
+					<Term>cbc:ID</Term>
+					<Name>Catalogue Receiver identifier</Name>
+					<Description>Use in the absence of or in addition to Party Name. Use an
+						identifier known to the document recipient.</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-031</Reference>
+					<Attribute usage="Optional">
+						<Term>schemeID</Term>
+						<Name>Scheme identifier</Name>
+						<Description>Scheme identifier of the Receiver identification</Description>
+						<Reference type="CODE_LIST">ICD</Reference>
+						<Value type="EXAMPLE">0184</Value>
+					</Attribute>
+					<Value type="EXAMPLE">12345678</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PartyName</Term>
+				<Name>Party name</Name>
+				<Reference type="RULE">PEPPOL-T21-R006</Reference>
+				<Element>
+					<Term>cbc:Name</Term>
+					<Name>Catalogue Receiver name</Name>
+					<Description>Use in the absence of or in addition to Party Identifier.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-032</Reference>
+					<Value type="EXAMPLE">Receiver Party name</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:PostalAddress</Term>
+				<Name>Receiver Postal Address</Name>
+				<Description>A group of business terms providing information about the address of the catalogue price update Receiver.</Description>
+				<Reference type="BUSINESS_TERM">tir21-033</Reference>
+				<Element cardinality="0..1">
+					<Term>cbc:StreetName</Term>
+					<Name>Address line 1</Name>
+					<Description>The main address line in a postal address usually the street name
+						and number.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-034</Reference>
+					<Value type="EXAMPLE">Main street 1</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:CityName</Term>
+					<Name>City</Name>
+					<Description>The common name of the city where the postal address is. The name
+						is written in full rather than as a code.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-035</Reference>
+					<Value type="EXAMPLE">London</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:PostalZone</Term>
+					<Name>Post code</Name>
+					<Description>The identifier for an addressable group of properties according to
+						the relevant national postal service, such as a ZIP code or Post
+						Code.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-036</Reference>
+					<Value type="EXAMPLE">N12 W34</Value>
+				</Element>
+				<Element>
+					<Term>cac:Country</Term>
+					<Name>Country</Name>
+					<Element>
+						<Term>cbc:IdentificationCode</Term>
+						<Name>Catalogue Receiver Country code</Name>
+						<Description>A code that identifies the country. The lists of valid
+							countries are registered with the ISO 3166-1 Maintenance agency,
+							"Codes for the representation of names of countries and their
+							subdivisions". Codes must be according to the alpha-2
+							representation.</Description>
+						<DataType>Code</DataType>
+						<Reference type="BUSINESS_TERM">tir21-037</Reference>
+
+						<Reference type="CODE_LIST">ISO3166</Reference>
+						<Value type="EXAMPLE">DK</Value>
+					</Element>
+				</Element>
+			</Element>
+			<Element>
+				<Term>cac:PartyLegalEntity</Term>
+				<Name>Party Legal Entity</Name>
+				<Element>
+					<Term>cbc:RegistrationName</Term>
+					<Name>Receiver legal registration name</Name>
+					<Description>The name under which the receiver is legally
+						registered.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-038</Reference>
+					<Value type="EXAMPLE">Receiver Party name</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:CompanyID</Term>
+					<Name>Receiver legal registration identifier</Name>
+					<Description>A catalogue price update may contain the identifier assigned to the party by
+						the national company registrar.</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-039</Reference>
+					<Attribute usage="Optional">
+						<Term>schemeID</Term>
+						<Name>Receiver legal registration identifier identification scheme identifier</Name>
+						<Description>The identification scheme identifier of the receiver legal registration identifier.</Description>
+						<Reference type="CODE_LIST">ICD</Reference>
+						<Value type="EXAMPLE">0002</Value>
+					</Attribute>
+					<Value type="EXAMPLE">8346294</Value>
+				</Element>
+			</Element>
+			<Element cardinality="0..1">
+				<Term>cac:Contact</Term>
+				<Name>Catalogue receiver contact</Name>
+				<Element cardinality="0..1">
+					<Term>cbc:Name</Term>
+					<Name>Contact person name</Name>
+					<Description>The name of the contact person.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-040</Reference>
+					<Value type="EXAMPLE">Ole Olsen</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:Telephone</Term>
+					<Name>Contact telephone number</Name>
+					<Description>A phone number for the contact person. If the person has a
+						direct number, this is that number.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-041</Reference>
+					<Value type="EXAMPLE">90123456</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cbc:ElectronicMail</Term>
+					<Name>Contact email address</Name>
+					<Description>The e-mail address for the contact person. If the person has a
+						direct e-mail this is that email.</Description>
+					<DataType>Text</DataType>
+					<Reference type="BUSINESS_TERM">tir21-042</Reference>
+					<Value type="EXAMPLE">ole.olsen@supplier.no</Value>
+				</Element>
+			</Element>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cac:SellerSupplierParty</Term>
+			<Name>Catalogue price update supplier</Name>
+			<Description>The party that provides the items specified in the
+                catalogue.</Description>
+			<Reference type="BUSINESS_TERM">tir21-043</Reference>
+			<Element>
+				<Term>cac:Party</Term>
+				<Name>Party</Name>
+				<Element>
+					<Term>cbc:EndpointID</Term>
+					<Name>Supplier party electronic address</Name>
+					<Description>Identifies the supplier party's electronic address</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-044</Reference>
+					<Attribute>
+						<Term>schemeID</Term>
+						<Name>Scheme identifier</Name>
+						<Description>Scheme identifier for the electronic address</Description>
+						<Reference type="CODE_LIST">eas</Reference>
+						<Value type="EXAMPLE">0088</Value>
+					</Attribute>
+					<Value type="EXAMPLE">7300010000001</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PartyIdentification</Term>
+					<Name>Party Identification</Name>
+					<Reference type="RULE">PEPPOL-T21-R009</Reference>
+					<Element>
+						<Term>cbc:ID</Term>
+						<Name>Catalogue Supplier identifier</Name>
+						<Description>Use in the absence of or in addition to Party Name. Use an
+							identifier known to the document recipient.</Description>
+						<DataType>Identifier</DataType>
+						<Reference type="BUSINESS_TERM">tir21-045</Reference>
+						<Attribute usage="Optional">
+							<Term>schemeID</Term>
+							<Name>Scheme identifier</Name>
+							<Description>Scheme identifier of the Supplier identification</Description>
+							<Reference type="CODE_LIST">ICD</Reference>
+							<Value type="EXAMPLE">0184</Value>
+						</Attribute>
+						<Value type="EXAMPLE">12345678</Value>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PartyName</Term>
+					<Name>Party name</Name>
+					<Reference type="RULE">PEPPOL-T21-R009</Reference>
+					<Element>
+						<Term>cbc:Name</Term>
+						<Name>Catalogue Supplier name</Name>
+						<Description>Use in the absence of or in addition to Party Identifier.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-046</Reference>
+						<Value type="EXAMPLE">Supplier</Value>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PostalAddress</Term>
+					<Name>Supplier Postal Address</Name>
+					<Description>A group of business terms providing information about the address of the catalogue price update Supplier.</Description>
+					<Reference type="BUSINESS_TERM">tir21-047</Reference>
+					<Element cardinality="0..1">
+						<Term>cbc:StreetName</Term>
+						<Name>Address line 1</Name>
+						<Description>The main address line in a postal address usually the street name
+							and number.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-048</Reference>
+						<Value type="EXAMPLE">Main street 1</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:CityName</Term>
+						<Name>City</Name>
+						<Description>The common name of the city where the postal address is. The name
+							is written in full rather than as a code.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-049</Reference>
+						<Value type="EXAMPLE">London</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:PostalZone</Term>
+						<Name>Post code</Name>
+						<Description>The identifier for an addressable group of properties according to
+							the relevant national postal service, such as a ZIP code or Post
+							Code.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-050</Reference>
+						<Value type="EXAMPLE">N12 W34</Value>
+					</Element>
+					<Element>
+						<Term>cac:Country</Term>
+						<Name>Country</Name>
+						<Element>
+							<Term>cbc:IdentificationCode</Term>
+							<Name>Catalogue Supplier Country code</Name>
+							<Description>A code that identifies the country. The lists of valid
+								countries are registered with the ISO 3166-1 Maintenance agency,
+								"Codes for the representation of names of countries and their
+								subdivisions". Codes must be according to the alpha-2
+								representation.</Description>
+							<DataType>Code</DataType>
+							<Reference type="BUSINESS_TERM">tir21-051</Reference>
+
+							<Reference type="CODE_LIST">ISO3166</Reference>
+							<Value type="EXAMPLE">DK</Value>
+						</Element>
+					</Element>
+				</Element>
+				<Element>
+					<Term>cac:PartyLegalEntity</Term>
+					<Name>Party Legal Entity</Name>
+					<Element>
+						<Term>cbc:RegistrationName</Term>
+						<Name>Supplier legal registration name</Name>
+						<Description>The name under which the supplier is legally
+							registered.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-052</Reference>
+						<Value type="EXAMPLE">Supplier Party name</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:CompanyID</Term>
+						<Name>Supplier legal registration identifier</Name>
+						<Description>A catalogue price update may contain the identifier assigned to the party by
+							the national company registrar.</Description>
+						<DataType>Identifier</DataType>
+						<Reference type="BUSINESS_TERM">tir21-053</Reference>
+						<Attribute usage="Optional">
+							<Term>schemeID</Term>
+							<Name>Supplier legal registration identifier identification scheme identifier</Name>
+							<Description>The identification scheme identifier of the supplier legal registration identifier.</Description>
+							<Reference type="CODE_LIST">ICD</Reference>
+							<Value type="EXAMPLE">0002</Value>
+						</Attribute>
+						<Value type="EXAMPLE">8346294</Value>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:Contact</Term>
+					<Name>Catalogue supplier contact</Name>
+					<Element cardinality="0..1">
+						<Term>cbc:Name</Term>
+						<Name>Contact person name</Name>
+						<Description>The name of the contact person.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-054</Reference>
+						<Value type="EXAMPLE">Ole Olsen</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:Telephone</Term>
+						<Name>Contact telephone number</Name>
+						<Description>A phone number for the contact person. If the person has a
+							direct number, this is that number.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-055</Reference>
+						<Value type="EXAMPLE">90123456</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:ElectronicMail</Term>
+						<Name>Contact email address</Name>
+						<Description>The e-mail address for the contact person. If the person has a
+							direct e-mail this is that email.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-056</Reference>
+						<Value type="EXAMPLE">ole.olsen@supplier.no</Value>
+					</Element>
+				</Element>
+			</Element>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cac:ContractorCustomerParty</Term>
+			<Name>Catalogue price update customer</Name>
+			<Description>The party who may order from the catalogue.</Description>
+			<Reference type="BUSINESS_TERM">tir21-057</Reference>
+			<Element cardinality="0..1">
+				<Term>cac:Party</Term>
+				<Name>Party</Name>
+				<Element cardinality="0..1">
+					<Term>cbc:EndpointID</Term>
+					<Name>Customer party electronic address</Name>
+					<Description>Identifies the customer party's electronic address</Description>
+					<DataType>Identifier</DataType>
+					<Reference type="BUSINESS_TERM">tir21-058</Reference>
+					<Attribute>
+						<Term>schemeID</Term>
+						<Name>Scheme identifier</Name>
+						<Description>Scheme identifier for the electronic address</Description>
+						<Reference type="CODE_LIST">eas</Reference>
+						<Value type="EXAMPLE">0088</Value>
+					</Attribute>
+					<Value type="EXAMPLE">7300010000001</Value>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PartyIdentification</Term>
+					<Name>Party identification</Name>
+					<Reference type="RULE">PEPPOL-T21-R010</Reference>
+					<Element>
+						<Term>cbc:ID</Term>
+						<Name>Catalogue customer identifier</Name>
+						<Description>Use in the absence of or in addition to Party Name. Use an
+                            identifier known to the document recipient.</Description>
+						<DataType>Identifier</DataType>
+						<Reference type="BUSINESS_TERM">tir21-059</Reference>
+						<Attribute usage="Optional">
+							<Term>schemeID</Term>
+							<Name>Scheme identifier</Name>
+							<Description>Scheme identifier for Catalogue customer identifier</Description>
+
+							<Reference type="CODE_LIST">ICD</Reference>
+							<Value type="EXAMPLE">0184</Value>
+						</Attribute>
+						<Value type="EXAMPLE">DK93287241</Value>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PartyName</Term>
+					<Name>Party name</Name>
+					<Reference type="RULE">PEPPOL-T21-R010</Reference>
+					<Element>
+						<Term>cbc:Name</Term>
+						<Name>Catalogue customer trading name</Name>
+						<Description>Use in the absence of or in addition to Party
+                            Identifier.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-060</Reference>
+						<Value type="EXAMPLE">Customer</Value>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:PostalAddress</Term>
+					<Name>Postal address</Name>
+					<Element cardinality="0..1">
+						<Term>cbc:StreetName</Term>
+						<Name>Address line 1</Name>
+						<Description>The main address line in a postal address usually the street
+							name and number.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-061</Reference>
+						<Value type="EXAMPLE">Storgata 1</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:AdditionalStreetName</Term>
+						<Name>Address line 2</Name>
+						<Description>An additional address line in a postal address that can be
+							used to give further details supplementing the main line. Common use are
+							secondary house number in a complex or in a building.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-062</Reference>
+						<Value type="EXAMPLE">Suite 123</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:CityName</Term>
+						<Name>City</Name>
+						<Description>The common name of the city where the postal address is. The
+							name is written in full rather than as a code.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-063</Reference>
+						<Value type="EXAMPLE">Oslo</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:PostalZone</Term>
+						<Name>Post code</Name>
+						<Description>The identifier for an addressable group of properties
+							according to the relevant national postal service, such as a ZIP code or
+							Post Code.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-064</Reference>
+						<Value type="EXAMPLE">0612</Value>
+					</Element>
+					<Element>
+						<Term>cac:Country</Term>
+						<Name>Country</Name>
+						<Element>
+							<Term>cbc:IdentificationCode</Term>
+							<Name>Country code</Name>
+							<Description>A code that identifies the country. The lists of valid
+								countries are registered with the ISO 3166-1 Maintenance agency,
+								"Codes for the representation of names of countries and their
+								subdivisions". Codes must be according to the alpha-2
+								representation.</Description>
+							<DataType>Code</DataType>
+							<Reference type="BUSINESS_TERM">tir21-065</Reference>
+							<Reference type="CODE_LIST">ISO3166</Reference>
+							<Value type="EXAMPLE">NO</Value>
+						</Element>
+					</Element>
+				</Element>
+				<Element cardinality="0..1">
+					<Term>cac:Contact</Term>
+					<Name>Contact</Name>
+					<Element cardinality="0..1">
+						<Term>cbc:Name</Term>
+						<Name>Contact person name</Name>
+						<Description>The name of the contact person.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-066</Reference>
+						<Value type="EXAMPLE">Jens Olesen</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:Telephone</Term>
+						<Name>Contact telephone number</Name>
+						<Description>A phone number for the contact person. If the person has a
+                            direct number, this is that number.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-067</Reference>
+						<Value type="EXAMPLE">29347213412</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:ElectronicMail</Term>
+						<Name>Contact email address</Name>
+						<Description>The e-mail address for the contact person. If the person has a
+                            direct e-mail this is that email.</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-068</Reference>
+						<Value type="EXAMPLE">jens.olesen@test.dk</Value>
+					</Element>
+				</Element>
+			</Element>
+		</Element>
+		<Element cardinality="0..1">
+			<Term>cac:TradingTerms</Term>
+			<Name>Trading terms</Name>
+			<Element cardinality="0..n">
+				<Term>cbc:Information</Term>
+				<Name>General payment conditions</Name>
+				<Description>Information about the general payment conditions</Description>
+				<DataType>Text</DataType>
+				<Reference type="BUSINESS_TERM">tir21-069</Reference>
+				<Value type="EXAMPLE">Net within 30 days</Value>
+			</Element>
+		</Element>
+		<Element cardinality="1..n">
+			<Term>cac:CataloguePricingUpdateLine</Term>
+			<Name>Catalogue price update line</Name>
+			<Description>Price update line content</Description>
+			<Reference type="BUSINESS_TERM">tir21-070</Reference>
+			<Element>
+				<Term>cbc:ID</Term>
+				<Name>Catalogue price update line identifier</Name>
+				<Description>Identifies the catalogue line whose price information is updated. The value shall be the line identifier of that line in the catalogue referred to in the related catalogue reference.</Description>
+				<DataType>Identifier</DataType>
+				<Reference type="BUSINESS_TERM">tir21-071</Reference>
+				<Reference type="RULE">PEPPOL-T21-R012</Reference>
+				<Value type="EXAMPLE">1</Value>
+			</Element>
+			<Element cardinality="1..n">
+				<Term>cac:RequiredItemLocationQuantity</Term>
+				<Name>Required Item Location Quantity</Name>
+				<Element cardinality="0..1">
+					<Term>cbc:MinimumQuantity</Term>
+					<Name>Quantity threshold</Name>
+					<Description>Used to indicate the threshold quantity for the given price</Description>
+					<DataType>Quantity</DataType>
+					<Reference type="BUSINESS_TERM">tir21-072</Reference>
+					<Reference type="RULE">PEPPOL-T21-R008</Reference>
+					<Attribute>
+						<Term>unitCode</Term>
+						<Name>Quantity threshold units</Name>
+						<Description>The unit of measure that applies to the quantity threshold.</Description>
+						<DataType>Code</DataType>
+						<Reference type="CODE_LIST">UNECERec20</Reference>
+						<Value type="EXAMPLE">C62</Value>
+					</Attribute>
+					<Value type="EXAMPLE">1</Value>
+				</Element>
+				<Element>
+					<Term>cac:Price</Term>
+					<Name>Price</Name>
+					<Element>
+						<Term>cbc:PriceAmount</Term>
+						<Name>Item price</Name>
+						<Description>The price for the item. The price is given for each orderable unit.</Description>
+						<DataType>Price amount</DataType>
+						<Reference type="BUSINESS_TERM">tir21-073</Reference>
+						<Reference type="RULE">PEPPOL-T21-R011</Reference>
+						<Value type="EXAMPLE">10.00</Value>
+						<Attribute>
+							<Term>currencyID</Term>
+							<Description>Mandatory attribute</Description>
+
+							<Reference type="CODE_LIST">ISO4217</Reference>
+							<Value type="EXAMPLE">EUR</Value>
+						</Attribute>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:BaseQuantity</Term>
+						<Name>Item price base quantity</Name>
+						<Description>The number of item units to which the price applies</Description>
+						<DataType>Quantity</DataType>
+						<Reference type="BUSINESS_TERM">tir21-074</Reference>
+						<Attribute>
+							<Term>unitCode</Term>
+							<Name>Item price base quantity unit of measure code</Name>
+							<Description>The unit of measure that applies to the Item price base quantity.</Description>
+							<DataType>Code</DataType>
+							<Reference type="CODE_LIST">UNECERec20</Reference>
+							<Value type="EXAMPLE">XCS</Value>
+						</Attribute>
+						<Value type="EXAMPLE">1</Value>
+					</Element>
+					<Element cardinality="0..1">
+						<Term>cbc:OrderableUnitFactorRate</Term>
+						<Name>OrderableUnit FactorRate</Name>
+						<Description>The factor used to convert the Base Quantity to an Orderable
+                            Unit. Must be specified if the Orderable Unit differs from the Base
+                            Quantity. If not present, assumed value is 1</Description>
+						<DataType>Text</DataType>
+						<Reference type="BUSINESS_TERM">tir21-075</Reference>
+						<Value type="EXAMPLE">1</Value>
+					</Element>
+				</Element>
+			</Element>
+		</Element>
+	</Document>
+</Structure>

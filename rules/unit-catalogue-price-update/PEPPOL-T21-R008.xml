@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t21-base-3.0">
+	<assert>
+		<description>Verify quantity threshold is not negative</description>
+		<scope>PEPPOL-T21-R008</scope>
+	</assert>
+
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T21-R008</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:CataloguePricingUpdateLine>
+				<cac:RequiredItemLocationQuantity>
+						<cbc:MinimumQuantity unitCode="XPK">10</cbc:MinimumQuantity>
+				</cac:RequiredItemLocationQuantity>
+			</cac:CataloguePricingUpdateLine>
+
+		</CataloguePricingUpdate>
+	</test>
+
+	<test id="2">
+		<assert>
+			<success>PEPPOL-T21-R008</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:CataloguePricingUpdateLine>
+				<cac:RequiredItemLocationQuantity>
+						<cbc:MinimumQuantity unitCode="XPK">0</cbc:MinimumQuantity>
+				</cac:RequiredItemLocationQuantity>
+			</cac:CataloguePricingUpdateLine>
+
+		</CataloguePricingUpdate>
+	</test>
+
+
+	<test id="3">
+		<assert>
+			<error>PEPPOL-T21-R008</error>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+				xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+				xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cac:CataloguePricingUpdateLine>
+				<cac:RequiredItemLocationQuantity>
+						<cbc:MinimumQuantity unitCode="XPK">-1</cbc:MinimumQuantity>
+				</cac:RequiredItemLocationQuantity>
+			</cac:CataloguePricingUpdateLine>
+
+		</CataloguePricingUpdate>
+	</test>
+
+</testSet>

@@ -1,0 +1,8 @@
+[[catalogue-update-response-business-rules]]
+= Catalogue update response business rules
+
+[cols="1,4,1",options="header",]
+|====
+|*RuleID* |*Rule* |*error level*
+|PEPPOL-T59-R001 |Specification identifier SHALL start with the value 'urn:fdc:peppol.eu:poacc:trns:catalogue_update_response:3' |fatal
+|====

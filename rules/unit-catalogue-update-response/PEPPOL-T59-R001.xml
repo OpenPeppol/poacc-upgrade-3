@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t59-base-3.0">
+	<assert>
+		<scope>PEPPOL-T59-R001</scope>
+		<description>Verify that CustomizationID is correct</description>
+	</assert>
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T59-R001</success>
+		</assert>
+		<ApplicationResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+
+			<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue_update_response:3</cbc:CustomizationID>
+
+		</ApplicationResponse>
+	</test>
+
+	<test id="2">
+		<assert>
+			<error>PEPPOL-T59-R001</error>
+		</assert>
+		<ApplicationResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+
+			<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue_response:3</cbc:CustomizationID>
+
+		</ApplicationResponse>
+	</test>
+</testSet>

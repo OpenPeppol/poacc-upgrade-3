@@ -1,0 +1,11 @@
+[[identification]]
+== Identification of the catalogue price update
+
+Each catalogue price update has an identifier that is unique for the catalogue provider. A version can be stated in addition.
+The catalogue update response refers to this identifier, and to the version when it is stated.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/Snippet-1-1.xml[tags=identifier;version]
+----

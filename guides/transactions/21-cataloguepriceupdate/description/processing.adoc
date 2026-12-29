@@ -1,0 +1,9 @@
+[[processing]]
+== Processing of a catalogue price update
+
+The receiver processes a catalogue price update as follows:
+
+* The receiver accepts or rejects the catalogue price update as a whole. The catalogue update response does not refer to single lines.
+* Catalogue lines that are not listed in the catalogue price update remain unchanged.
+* The prices stated for a line replace all prices of that line in the catalogue.
+* If a line identifier is not found in the catalogue referred to, the receiver rejects the catalogue price update.

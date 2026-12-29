@@ -1,0 +1,15 @@
+[[code-lists-business-rules]]
+= Code lists business rules
+
+The code lists below are checked by the basic rules of each transaction.
+
+[cols="2,3",options="header",]
+|====
+|*Element* |*Code list*
+|Endpoint identifier scheme |Electronic Address Scheme (EAS)
+|Party identifier scheme and company identifier scheme |ISO 6523 ICD list
+|Country code |ISO 3166-1 alpha 2
+|Currency of the price amount |ISO 4217
+|Unit of measure of quantities |UN/ECE Recommendation 20, including Recommendation 21 codes prefixed with X
+|Response code |UNCL4343, Peppol subset
+|====

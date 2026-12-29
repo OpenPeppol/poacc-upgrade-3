@@ -1,0 +1,13 @@
+
+[[peppol-bis-cpu-benefits]]
+= Peppol BIS - Benefits for Catalogue Price Update With Response
+
+Catalogue price updates are used to maintain the prices of products and services in an established catalogue that is part of a contract, such as a framework agreement.
+
+* The buyer (or a catalogue provider on his behalf) can present the information in a web shop where he can ensure correctness of product prices.
+* The supplier can provide the customer with correct price information at all times and ensure high data quality in orders based on the catalogue he prepares.
+* Implementing the catalogue price update provides the possibility of designing fully automated purchasing flows in which the electronic documents can be validated and matched automatically, thereby saving resources compared to manual processing.
+* Implementation of a catalogue price update can be the first step in automating the purchasing process followed by an order and an invoice, leading to entire purchasing process running from sourcing, ordering and invoicing to payment.
+* Buyers can accept or reject the catalogue price update using a catalogue update response.
+
+This Peppol BIS is partly based on the CEN/ISSS WS/BII Profile BII02 specification.

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t21-base-3.0">
+	<assert>
+		<scope>PEPPOL-T21-R018</scope>
+		<description>Verify that CustomizationID is correct</description>
+	</assert>
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T21-R018</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue_price_update:3</cbc:CustomizationID>
+
+		</CataloguePricingUpdate>
+	</test>
+
+	<test id="2">
+		<assert>
+			<error>PEPPOL-T21-R018</error>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>
+
+		</CataloguePricingUpdate>
+	</test>
+</testSet>

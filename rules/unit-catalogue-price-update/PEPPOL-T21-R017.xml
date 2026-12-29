@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t21-base-3.0">
+	<assert>
+		<scope>PEPPOL-T21-R017</scope>
+		<description>Verify that ProfileID is correct</description>
+	</assert>
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T21-R017</success>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_price_update_w_response:3</cbc:ProfileID>
+
+		</CataloguePricingUpdate>
+	</test>
+
+
+	<test id="2">
+		<assert>
+			<error>PEPPOL-T21-R017</error>
+		</assert>
+		<CataloguePricingUpdate xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:CataloguePricingUpdate-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_wo_response:3</cbc:ProfileID>
+
+		</CataloguePricingUpdate>
+	</test>
+</testSet>
