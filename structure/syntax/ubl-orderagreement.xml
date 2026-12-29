@@ -28,7 +28,8 @@
                 It enables the buyer to process the document in an appropriate way.</Description>
 			<DataType>Identifier</DataType>
 			<Reference type="BUSINESS_TERM">tir110-008</Reference>
-			<Value type="FIXED">urn:fdc:peppol.eu:poacc:bis:order_agreement:3</Value>
+			<Reference type="RULE">PEPPOL-T110-R031</Reference>
+			<Value type="EXAMPLE">urn:fdc:peppol.eu:poacc:bis:order_agreement:3</Value>
 		</Element>
 		<Element>
 			<Term>cbc:ID</Term>

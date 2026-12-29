@@ -15,6 +15,7 @@
     <Documentation path="profiles/30-despatchadvice/">- Peppol BIS Despatch Advice 3.1</Documentation>
     <Documentation path="profiles/18-punchout/">- Peppol BIS Punch Out 3.1</Documentation>
     <Documentation path="profiles/42-orderagreement/">- Peppol BIS Order Agreement 3.0</Documentation>
+    <Documentation path="profiles/69-orderagreement-w-response/">- Peppol BIS Order Agreement with response 3.0</Documentation>
     <Documentation path="profiles/36-mlr/">- Peppol BIS Message Level Response 3.0</Documentation>
     <Documentation path="profiles/63-invoiceresponse/">- Peppol BIS Invoice Response 3.2</Documentation>
     <Documentation path="profiles/66-billing-with-response/">- Peppol BIS Billing with response 3.0</Documentation>
@@ -38,6 +39,11 @@
         <Type>Structure-1</Type>
         <Path>structure/syntax/ubl-orderagreement.xml</Path>
         <Title>Peppol Order Agreement transaction 3.2 (T110)</Title>
+    </Resource>
+    <Resource>
+        <Type>Structure-1</Type>
+        <Path>structure/syntax/ubl-orderagreement-response.xml</Path>
+        <Title>Peppol Order Agreement Response transaction 3.0 (T112)</Title>
     </Resource>
     <Resource>
         <Type>Structure-1</Type>
@@ -108,6 +114,12 @@
         <Type>native:Schematron</Type>
         <Path>rules/sch/parts/PEPPOL-M-T110.sch</Path>
         <Title>Business rules for Peppol Order Agreement transaction 3.2</Title>
+    </Resource>
+    <Resource>
+        <Identifier>T112</Identifier>
+        <Type>native:Schematron</Type>
+        <Path>rules/sch/parts/PEPPOL-M-T112.sch</Path>
+        <Title>Business rules for Peppol Order Agreement Response transaction 3.0</Title>
     </Resource>
     <Resource>
         <Identifier>T114</Identifier>

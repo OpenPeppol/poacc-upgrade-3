@@ -12,6 +12,7 @@
   <testfolder>unit-mlr</testfolder>
   <testfolder>unit-order</testfolder>
   <testfolder>unit-order-agreement</testfolder>
+  <testfolder>unit-order-agreement-response</testfolder>
   <testfolder>unit-order-response</testfolder>
   <testfolder>unit-punch-out</testfolder>
   <testfolder>unit-order-change</testfolder>
@@ -30,6 +31,7 @@
   <testfolder>snippets/order</testfolder>
   <testfolder>snippets/order-response</testfolder>
   <testfolder>snippets/order-agreement</testfolder>
+  <testfolder>snippets/order-agreement-with-response</testfolder>
   <testfolder>snippets/catalogue</testfolder>
   <testfolder>snippets/punchout</testfolder>
   <testfolder>snippets/despatch</testfolder>
@@ -79,6 +81,12 @@
     <title>PEPPOL Order Agreement 3.0 (T110)</title>
     <inherit>ubl-orderresponse-2.1</inherit>
     <file source="sch/PEPPOLBIS-T110.sch" path="xsl/PEPPOLBIS-T110.xsl"/>
+  </configuration>
+  <configuration>
+    <identifier>peppolbis-t112-base-3.0</identifier>
+    <title>PEPPOL Order Agreement Response 3.0 (T112)</title>
+    <inherit>ubl-applicationresponse-2.1</inherit>
+    <file source="sch/PEPPOLBIS-T112.sch" path="xsl/PEPPOLBIS-T112.xsl"/>
   </configuration>
   <configuration>
     <identifier>peppolbis-t111-base-3.0</identifier>
@@ -144,6 +152,22 @@
     <profileId>urn:fdc:peppol.eu:poacc:bis:order_agreement:3</profileId>
     <customizationId>urn:fdc:peppol.eu:poacc:trns:order_agreement:3</customizationId>
     <inherit>peppolbis-t110-base-3.0</inherit>
+  </configuration>
+
+  <configuration>
+    <identifier>peppolbis-69</identifier>
+    <title>PEPPOL BIS 69 Order agreement with response 3.0</title>
+    <profileId>urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3</profileId>
+    <customizationId>urn:fdc:peppol.eu:poacc:trns:order_agreement:3</customizationId>
+    <inherit>peppolbis-t110-base-3.0</inherit>
+  </configuration>
+
+  <configuration>
+    <identifier>peppolbis-69-response</identifier>
+    <title>PEPPOL BIS 69 Order agreement response 3.0</title>
+    <profileId>urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3</profileId>
+    <customizationId>urn:fdc:peppol.eu:poacc:trns:order_agreement_response:3</customizationId>
+    <inherit>peppolbis-t112-base-3.0</inherit>
   </configuration>
 
   <configuration>

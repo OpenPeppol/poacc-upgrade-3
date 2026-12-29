@@ -1,0 +1,23 @@
+= Next release
+[horizontal]
+Release date:: To be decided
+* Date of member review: To be decided
+* Date of publication: To be decided
+* Mandatory to use from: To be decided
+
+== New BIS documents
+* Added new document - BIS Order Agreement with response 3.0 (Profile 69) with the following transactions:
+** New transaction - Peppol Order Agreement Response transaction 3.0 (T112)
+** Existing transaction - Peppol Order Agreement transaction 3.2 (T110)
+
+== New transactions
+* Peppol Order Agreement Response transaction 3.0 (T112)
+
+== Changes to syntax
+* Order Agreement transaction (T110)
+** The business process type identifier (cbc:ProfileID) is no longer a fixed value. It can be the profile identifier of BIS Order Agreement or of BIS Order Agreement with response.
+
+== Changes to transaction rules
+* Order Agreement transaction (T110)
+** New rule PEPPOL-T110-R031 added. The profile identifier shall be urn:fdc:peppol.eu:poacc:bis:order_agreement:3 or urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3.
+

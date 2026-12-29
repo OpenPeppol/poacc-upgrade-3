@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testSet xmlns="http://difi.no/xsd/vefa/validator/1.0"
+	configuration="peppolbis-t110-base-3.0">
+	<assert>
+		<description>Verify that ProfileID is order agreement or order agreement with response</description>
+		<scope>PEPPOL-T110-R031</scope>
+	</assert>
+	<test id="1">
+		<assert>
+			<success>PEPPOL-T110-R031</success>
+		</assert>
+		<OrderResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:order_agreement:3</cbc:ProfileID>
+
+		</OrderResponse>
+	</test>
+	<test id="2">
+		<assert>
+			<success>PEPPOL-T110-R031</success>
+		</assert>
+		<OrderResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3</cbc:ProfileID>
+
+		</OrderResponse>
+	</test>
+	<test id="3">
+		<assert>
+			<error>PEPPOL-T110-R031</error>
+		</assert>
+		<OrderResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>
+
+		</OrderResponse>
+	</test>
+	<test id="4">
+		<assert>
+			<error>PEPPOL-T110-R031</error>
+		</assert>
+		<OrderResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+			xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+			xmlns="urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2">
+
+			<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:4</cbc:ProfileID>
+
+		</OrderResponse>
+	</test>
+</testSet>

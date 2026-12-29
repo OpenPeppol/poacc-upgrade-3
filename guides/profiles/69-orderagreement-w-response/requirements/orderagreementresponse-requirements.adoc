@@ -1,0 +1,112 @@
+[[specific-orderagreementresponse-requirements]]
+= Specific order agreement response requirements
+
+[[general-1]]
+=== General
+
+[cols="1,5",options="header",]
+|====
+|*ID* a|
+
+*Requirement*
+
+
+a|
+
+OP-112-001
+
+
+ a|
+
+All transactions (order agreement and responses) must contain all information
+
+necessary for its application, i.e. it shall not rely on the availability of external references such as a centralized repository of item information.
+To ease the processing of a order agreement or a response, as no external data sources are needed.
+
+
+a|
+
+OP-112-002
+
+
+ a|
+
+It must be possible to check the integrity and authentication of the information content and to audit these aspects of the content.
+To check that the order agreement or
+
+the response is authentic.
+
+
+|====
+
+[[header-1]]
+=== Header
+
+[cols="1,5",options="header",]
+|====
+|*ID* a|
+
+*Requirement*
+
+
+a|
+
+OP-112-003
+
+
+ a|
+
+An order agreement response must have an id, an issue date and optionally an issue time.
+
+
+a|
+
+OP-112-004
+
+
+ a|
+
+An order agreement response must refer to the id of the order agreement transaction it is responding to.
+
+
+a|
+
+OP-112-005
+
+
+ a|
+
+In the case of rejection, the reason for the rejection has to be specified.
+The
+
+order agreement receiver can reject a transaction if it does not conform to the agreement under which the order agreement is delivered.
+By proving the information about the rejection, the seller will be enabled to correct the order agreement.
+
+
+a|
+
+OP-112-006
+
+
+ a|
+
+The issuer of the response has to be specified.
+This is the buyer.
+To
+
+check, if the response comes from the correct buyer.
+
+
+a|
+
+OP-112-008
+
+
+ a|
+
+The order agreement response may contain textual notes that may be used to make
+
+any comments or instructions relevant to the response.
+
+
+|====

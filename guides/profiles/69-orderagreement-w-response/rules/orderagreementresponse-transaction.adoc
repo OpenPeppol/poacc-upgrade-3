@@ -1,0 +1,30 @@
+[[order-agreement-response-business-rules]]
+= Order agreement response business rules
+
+Following rules have been defined for the order agreement response transaction.
+
+[cols="1,4,1",options="header",]
+|====
+|*RuleID* |*Rule* |*error level*
+|PEPPOL-T112-R001 |An order agreement response MUST have a profile identifier |fatal
+|PEPPOL-T112-R002 |An order agreement response MUST have a customization identifier |fatal
+|PEPPOL-T112-R003 |An order agreement response MUST contain the date of issue |fatal
+|PEPPOL-T112-R004 |An order agreement response MUST contain the response identifier |fatal
+|PEPPOL-T112-R005 |The party sending the order agreement response MUST be specified |fatal
+|PEPPOL-T112-R006 |The party receiving the order agreement response MUST be specified |fatal
+|PEPPOL-T112-R007 |An order agreement response sending party MUST contain the full name or an identifier |fatal
+|PEPPOL-T112-R008 |An order agreement response receiving party MUST contain the full name or an identifier |fatal
+|PEPPOL-T112-R009 |An order agreement rejection MUST contain a response decision |fatal
+|PEPPOL-T112-R010 |An order agreement response MUST contain a reference to the corresponding order agreement |fatal
+|PEPPOL-T112-R011 |An order agreement response that rejects the order agreement MUST state the reason for the rejection in a note |fatal
+|====
+
+Following rules have been defined by OpenPeppol. These rules apply in all implementations that follow this Peppol BIS.
+
+[cols="1,4,1",options="header",]
+|====
+|*RuleID* |*Rule* |*error level*
+|EUGEN-T112-R001 |An endpoint identifier MUST have a scheme identifier attribute |fatal
+|EUGEN-T112-R002 |A party identifier MUST have a scheme identifier attribute |fatal
+|EUGEN-T112-R003 |A response code MUST have a list identifier attribute “UNCL4343” |fatal
+|====

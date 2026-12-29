@@ -1,0 +1,16 @@
+[[business-rules]]
+= Rules
+
+:leveloffset: +1
+
+include::orderagreement-business.adoc[]
+
+include::orderagreement-transaction.adoc[]
+
+include::orderagreementresponse-transaction.adoc[]
+
+include::orderagreement-codelist.adoc[]
+
+include::orderagreementresponse-codelist.adoc[]
+
+:leveloffset: -1

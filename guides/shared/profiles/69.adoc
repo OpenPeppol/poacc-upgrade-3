@@ -1,0 +1,24 @@
+
+[[prof-69]]
+= Customization and Profile identifiers
+
+In the table below you will find the values to be used as the specification identifier and the business process type for this profile
+
+[cols="3s,2,6", options="header"]
+|===
+| Type
+| Element
+| Value
+
+| Order Agreement (Trdm110)
+| `cbc:CustomizationID`
+| urn:fdc:peppol.eu:poacc:trns:order_agreement:3
+
+| Order Agreement Response (Trdm112)
+| `cbc:CustomizationID`
+| urn:fdc:peppol.eu:poacc:trns:order_agreement_response:3
+
+| Both transactions
+| `cbc:ProfileID`
+| urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3
+|===

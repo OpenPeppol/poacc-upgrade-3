@@ -13,6 +13,12 @@
 					flag="fatal">[PEPPOL-T110-R030]-Specification identifier SHALL start with the value 'urn:fdc:peppol.eu:poacc:trns:order_agreement:3'.</assert>
 	</rule>
 
+	<rule context="cbc:ProfileID">
+			<assert id="PEPPOL-T110-R031"
+					test="some $p in tokenize('urn:fdc:peppol.eu:poacc:bis:order_agreement:3 urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3', '\s') satisfies $p = normalize-space(.)"
+					flag="fatal">[PEPPOL-T110-R031]-An order agreement transaction SHALL use profile order agreement or order agreement with response.</assert>
+	</rule>
+
 
 	<rule context="cac:Item">
 		<assert id= "PEPPOL-T110-R002"

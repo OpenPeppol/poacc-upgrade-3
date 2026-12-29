@@ -1,0 +1,44 @@
+[[description-of-the-order-agreement-response-message]]
+= Description of the order agreement response message
+
+[[oa-response-decision]]
+== Decision and reference to the order agreement
+
+The order agreement response contains the decision of the buyer as a response code.
+
+[cols="1,4",options="header"]
+|====
+|Code |Meaning
+|AP |Accepted
+|RE |Rejected
+|====
+
+The order agreement response refers to the identifier of the order agreement it is responding to.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/snippet-oa-response.xml[tags=response]
+----
+
+[[oa-response-reason]]
+== Reason for a rejection
+
+In the case of rejection, the reason for the rejection has to be specified. The reason is given as a note.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/snippet-oa-response.xml[tags=note]
+----
+
+[[oa-response-parties]]
+== Parties
+
+The issuer of the order agreement response is the buyer. The receiver is the seller.
+
+.Example:
+[source, xml, indent=0]
+----
+include::{snippet-dir}/snippet-oa-response.xml[tags=parties]
+----

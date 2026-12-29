@@ -1,0 +1,10 @@
+[[code-lists-orderagreementresponse-business-rules]]
+= Code lists business rules for order agreement response
+
+[cols="1,4,1",options="header",]
+|====
+|*Rule ID* |*Rule* |*Error level*
+|OP-T112-001 |An Endpoint Identifier Scheme MUST be from the list of Peppol Party Identifiers. |fatal
+|OP-T112-002 |A Party Identifier Scheme MUST be from the list of Peppol Party Identifiers |fatal
+|OP-T112-003 |A Response code MUST be from the UN CEFACT 4343 code list Peppol subset. |fatal
+|====

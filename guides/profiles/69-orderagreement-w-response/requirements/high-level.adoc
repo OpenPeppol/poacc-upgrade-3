@@ -1,0 +1,59 @@
+
+= High level requirements for order agreement
+
+Based on the <<goals-and-objectives>> of the Peppol BIS Order Agreement profile on which this BIS is based the following set of High level requirements are found. Each requirement is connected to a goal.
+
+[cols="1s,4,1",options="header",]
+|====
+|Req. ID
+|Requirement statement
+|Ref. to goal
+
+|BR-OAR-001
+|The order agreement transaction should be regarded as the seller's accepted order, and the seller is thereby obligated to supply the items/services according to the terms identified in the order agreement transaction.
+|G-OAR-004, G-OAR-005, G-OAR-008, G-OAR-012
+
+|BR-OAR-002
+|The order agreement transaction must contain up to date information.
+|G-OAR-001
+
+|BR-OAR-003
+|The order agreement transaction must contain sufficient information to enable the buyer to create a “copy of an order” based on the information. Examples being quantity, price, units, seller’s item identification and references the buyer may need to automatically match the electronic invoice.
+|G-OAR-004, G-OAR-005, G-OAR-008
+
+|BR-OAR-004
+|The order agreement transaction includes only items purchased by the buyer.
+|G-OAR-006, G-OAR-011
+
+|BR-OAR-005
+|The transaction must contain information to identify configured items.
+|G-OAR-005
+
+|BR-OAR-006
+|It must be possible to identify the transaction, and ensure it is authentic.
+|G-OAR-009
+
+|BR-OAR-007
+|It should be possible to reference the order agreement transaction to a single framework agreement, DPS agreement or any other contract or agreement.
+|G-OAR-009, G-OAR-013
+
+|BR-OAR-008
+|The parties exchanging the order agreement must be specified.
+|G-OAR-008
+
+|BR-OAR-009
+|The buyer should be able to make an order without having the seller’s catalogue present in the purchasing system.
+|G-OAR-002, G-OAR-003, G-OAR-007
+
+|BR-OAR-010
+|The order agreement transaction must contain information to improve the procurement process.
+|G-OAR-009
+
+|BR-OAR-011
+|The order agreement transaction must contain information to assure invoice order matching.
+|G-OAR-009, G-OAR-011, G-OAR-012
+
+|BR-OAR-012
+|The order agreement transaction should include information about item labels and certificates.
+|G-OAR-016
+|====

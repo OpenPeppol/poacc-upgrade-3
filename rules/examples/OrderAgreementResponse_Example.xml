@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Order agreement response that accepts the order agreement in OrderAgreementWithResponse_Example.xml. -->
+<ApplicationResponse xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2"
+	xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+	xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+	<cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order_agreement_response:3</cbc:CustomizationID>
+	<cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:order_agreement_w_response:3</cbc:ProfileID>
+	<cbc:ID>OAR-001</cbc:ID>
+	<cbc:IssueDate>2013-07-02</cbc:IssueDate>
+	<cbc:IssueTime>12:00:00</cbc:IssueTime>
+	<cbc:Note>The order agreement is accepted.</cbc:Note>
+	<cac:SenderParty>
+		<cbc:EndpointID schemeID="0088">7590000012347</cbc:EndpointID>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="0088">7590000012347</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>City Hospital</cbc:RegistrationName>
+		</cac:PartyLegalEntity>
+	</cac:SenderParty>
+	<cac:ReceiverParty>
+		<cbc:EndpointID schemeID="0088">7598000000128</cbc:EndpointID>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="0088">7598000000128</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>The Supplier AB</cbc:RegistrationName>
+		</cac:PartyLegalEntity>
+	</cac:ReceiverParty>
+	<cac:DocumentResponse>
+		<cac:Response>
+			<cbc:ResponseCode>AP</cbc:ResponseCode>
+		</cac:Response>
+		<cac:DocumentReference>
+			<cbc:ID>0263bf48-9a55-4d15-adf5-2c2921036d1c</cbc:ID>
+		</cac:DocumentReference>
+	</cac:DocumentResponse>
+</ApplicationResponse>
